@@ -42,7 +42,9 @@ this mod is for when you can't.
 
 ## Installation
 
-One jar for both sides.
+Download `chunkcourier-<version>.jar` from
+[Releases](https://github.com/bartoszzak/chunkcourier/releases), or build it from source
+(see [Building](#building)). One jar for both sides.
 
 - **Server**: drop the jar (plus Fabric API) into `mods/`. On first boot
   `config/chunkcourier.json` is written with defaults.
