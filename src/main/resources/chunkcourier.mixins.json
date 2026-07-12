@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "dev.bartoszzak.chunkcourier.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "minVersion": "0.8",
+  "mixins": [
+    "ChunkMapMixin",
+    "MinecraftServerAccessor"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

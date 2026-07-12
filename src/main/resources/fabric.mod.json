@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "chunkcourier",
+  "version": "${version}",
+  "name": "ChunkCourier",
+  "description": "Client-assisted chunk generation for private servers with trusted players. The server stays authoritative over world state; hash-matched clients contribute worldgen computation.",
+  "authors": [
+    "bartoszzak"
+  ],
+  "license": "MIT",
+  "contact": {
+    "sources": "https://github.com/bartoszzak/chunkcourier",
+    "issues": "https://github.com/bartoszzak/chunkcourier/issues"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.bartoszzak.chunkcourier.ChunkCourier"
+    ],
+    "client": [
+      "dev.bartoszzak.chunkcourier.client.ChunkCourierClient"
+    ]
+  },
+  "mixins": [
+    "chunkcourier.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
