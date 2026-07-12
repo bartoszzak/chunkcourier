@@ -12,6 +12,7 @@
     "sources": "https://github.com/bartoszzak/chunkcourier",
     "issues": "https://github.com/bartoszzak/chunkcourier/issues"
   },
+  "icon": "assets/chunkcourier/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
